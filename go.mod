@@ -5,7 +5,7 @@ go 1.26.8
 require (
 	webtyp.com/css v0.4.31
 	webtyp.com/ddl v0.0.59
-	webtyp.com/definitionc v0.1.42
+	webtyp.com/definitionc v0.1.50
 	webtyp.com/fmt v1.0.4
 	webtyp.com/json v0.5.40
 	webtyp.com/lang v0.1.22
@@ -16,7 +16,7 @@ require (
 
 require (
 	webtyp.com/color v0.1.2 // indirect
-	webtyp.com/definitioncheck v0.0.3 // indirect
+	webtyp.com/definitioncheck v0.0.10 // indirect
 	webtyp.com/escape v0.1.0 // indirect
 	webtyp.com/font v0.0.5 // indirect
 	webtyp.com/modfind v0.0.11 // indirect
