@@ -28,5 +28,5 @@ webtyp.com/router v0.5.11 h1:OE2Fq+dInyfn61fJ8fmlx3gZWHobkRbn+GEc2PueGJ0=
 webtyp.com/router v0.5.11/go.mod h1:wfki796l5z9mcjS9cVvSCX2rXu1nnsGpsWLz7GXTLBQ=
 webtyp.com/storage v0.2.8 h1:v+wstyP1bjSfIgTN/Xoq0JwC0nr7lfbgsXWWYK0a0Ec=
 webtyp.com/storage v0.2.8/go.mod h1:wI7dY1W2M/P6f51as2uSUthPaeE8pmOz9M3NkPfoZXg=
-webtyp.com/widget v0.6.57 h1:DLCE4vZwYxgVTAgeRPqshAh5MqeKfCbZaWKYqqORhZY=
-webtyp.com/widget v0.6.57/go.mod h1:vkE2Q1du59WwdKsTKAX1wdz24IMPWCslQkg5Ozis6M4=
+webtyp.com/widget v0.6.58 h1:uUQNI9Upbe+qsfO8cIJ8Zw+uBucy3JS9LHeRCb4px4U=
+webtyp.com/widget v0.6.58/go.mod h1:o229oFp5yEMG5xpONDlnkM5ibvfIezFJhT/8YcJu1o0=

@@ -11,7 +11,7 @@ require (
 	webtyp.com/lang v0.1.22
 	webtyp.com/model v0.2.26
 	webtyp.com/router v0.5.11
-	webtyp.com/widget v0.6.57
+	webtyp.com/widget v0.6.58
 )
 
 require (
