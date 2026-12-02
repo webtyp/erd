@@ -3,7 +3,7 @@ module webtyp.com/erd
 go 1.26.8
 
 require (
-	webtyp.com/css v0.4.35
+	webtyp.com/css v0.4.37
 	webtyp.com/ddl v0.0.59
 	webtyp.com/definitionc v0.1.51
 	webtyp.com/fmt v1.0.4
