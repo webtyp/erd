@@ -9,7 +9,7 @@ require (
 	webtyp.com/fmt v1.0.4
 	webtyp.com/json v0.5.40
 	webtyp.com/lang v0.1.24
-	webtyp.com/model v0.2.26
+	webtyp.com/model v0.2.30
 	webtyp.com/router v0.5.11
 	webtyp.com/widget v0.6.59
 	webtyp.com/widgetstyle v0.0.2
