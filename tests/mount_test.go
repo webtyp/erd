@@ -6,7 +6,7 @@ import (
 	"webtyp.com/erd"
 	"webtyp.com/json"
 	"webtyp.com/model"
-	"webtyp.com/router/mock"
+	"webtyp.com/router/backend/mock"
 )
 
 // mounted guards the diagram the way an app does: only "admin" may read erd.ResourceSchema.
