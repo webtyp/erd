@@ -23,5 +23,5 @@ require (
 	webtyp.com/font v0.0.5 // indirect
 	webtyp.com/modfind v0.0.11 // indirect
 	webtyp.com/msgtype v0.1.2 // indirect
-	webtyp.com/storage v0.2.8 // indirect
+	webtyp.com/storage v0.2.9 // indirect
 )
