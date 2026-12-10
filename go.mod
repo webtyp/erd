@@ -5,7 +5,7 @@ go 1.27.4
 require (
 	webtyp.com/css v0.4.39
 	webtyp.com/ddl v0.0.62
-	webtyp.com/definitionc v0.1.53
+	webtyp.com/definitionc v0.1.56
 	webtyp.com/fmt v1.0.4
 	webtyp.com/json v0.5.40
 	webtyp.com/lang v0.1.25
