@@ -18,7 +18,7 @@ require (
 require (
 	webtyp.com/buildassets v0.0.1 // indirect
 	webtyp.com/color v0.1.2 // indirect
-	webtyp.com/definitioncheck v0.0.14 // indirect
+	webtyp.com/definitioncheck v0.0.16 // indirect
 	webtyp.com/escape v0.1.0 // indirect
 	webtyp.com/font v0.0.5 // indirect
 	webtyp.com/modfind v0.0.11 // indirect
