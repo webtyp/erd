@@ -5,12 +5,12 @@ go 1.27.4
 require (
 	webtyp.com/buildassets v0.0.1
 	webtyp.com/css v0.4.43
-	webtyp.com/ddl v0.0.62
+	webtyp.com/ddl v0.0.68
 	webtyp.com/definitionc v0.1.59
 	webtyp.com/fmt v1.0.4
 	webtyp.com/json v0.5.40
 	webtyp.com/lang v0.1.25
-	webtyp.com/model v0.2.35
+	webtyp.com/model v0.2.36
 	webtyp.com/router v0.5.23
 	webtyp.com/widget v0.6.61
 	webtyp.com/widgetstyle v0.0.9
@@ -26,5 +26,5 @@ require (
 	webtyp.com/input v0.2.19 // indirect
 	webtyp.com/modfind v0.0.11 // indirect
 	webtyp.com/msgtype v0.1.2 // indirect
-	webtyp.com/storage v0.2.9 // indirect
+	webtyp.com/storage v0.2.16 // indirect
 )
