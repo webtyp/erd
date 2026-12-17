@@ -7,9 +7,9 @@ import (
 	"strings"
 	"testing"
 
+	"webtyp.com/definitionc"
 	"webtyp.com/erd"
 	"webtyp.com/erd/repo"
-	"webtyp.com/definitionc"
 )
 
 func TestWrite_DrawsOnceAndSkipsWhenUnchanged(t *testing.T) {

@@ -40,8 +40,8 @@ go from the foreign-key row of the child to the name row of the parent, drawn un
 No CSS is written here. The SVG carries the classes of the widget `erd` (`erd__box`, `erd__edge-soft`, …) and
 geometry; `css.go` colours them with the `widget/style` SVG recipes (`Paint`, `Ink`, `Line`, `Dashed`) from the
 surface roles, so the diagram follows the app's theme and its light/dark switch. A file opened outside any app
-(`Standalone`, what `repo.Write` writes) embeds the same sheet generated: `css.Theme(css.DefaultLight())` plus
-`RenderCSS`. Text inherits the app's font; a standalone file uses the viewer's default font.
+(`buildassets.Standalone`, what `repo.Write` writes) embeds the same sheet generated: `css.Theme(css.DefaultLight())` plus
+`buildassets.RenderCSS`. Text inherits the app's font; a standalone file uses the viewer's default font.
 
 ## What is drawn
 

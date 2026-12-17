@@ -10,7 +10,7 @@ In an app, the «Developer tools → Database» screen (`webtyp/layout/schemavie
 ```go
 // a module repo, from the models definitionc scans
 d := erd.ReadModule("alert_manager", models)
-os.WriteFile("docs/diagrams/database.svg", []byte(d.Standalone()), 0o644) // repo.Write does this
+os.WriteFile("docs/diagrams/database.svg", []byte(buildassets.Standalone(d)), 0o644) // repo.Write does this
 
 // an app, one group per migration step: a reference to a table nobody creates is an error
 d := erd.ReadApp(erd.Group{Name: "auth", Models: authModels}, erd.Group{Name: "rbac", Models: rbacModels})
@@ -33,7 +33,7 @@ erd.Mount(r, erd.SchemaPath, d).Requires(erd.ResourceSchema, model.Read) // GET 
 | `ReadSteps(steps ...ddl.Step) Diagram` | the app diagram from its migration steps |
 | `ReadModule(name, models) Diagram` | one module alone; tables of other modules are dashed «external» boxes |
 | `Diagram.SVG() string` | the drawing for a page that carries the app's stylesheet: classes and geometry only, coloured by `css.go` from the theme; same schema → same bytes; each table is `<g id="erd-table-<name>">` |
-| `Diagram.Standalone() string` | the same drawing for a file opened outside any app: one `<style>` generated from the theme tokens and `RenderCSS`, never written by hand |
+| `buildassets.Standalone(d) string` | the same drawing for a file opened outside any app: one `<style>` generated from the theme tokens and `buildassets.RenderCSS`, never written by hand (build time: `erd/buildassets`, never shipped) |
 | `Diagram.Findings() []Finding` / `Check() error` | problems, errors first / an error only when one is an error |
 | `Mount(r, path, d) router.Route` | read-only GET answering `Report{SVG, Findings}`; the caller declares access, never `Public()` |
 | `ResourceSchema`, `SchemaPath`, `Report`, `Finding`, `Rule` | what a browser screen needs to fetch and list the findings |

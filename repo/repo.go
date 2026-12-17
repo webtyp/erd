@@ -6,8 +6,10 @@ import (
 	"os"
 	"path/filepath"
 
-	"webtyp.com/erd"
+	_ "webtyp.com/buildassets" // a build-time writer: it runs from webtyp dev, never ships
 	"webtyp.com/definitionc"
+	"webtyp.com/erd"
+	"webtyp.com/erd/buildassets"
 )
 
 // File is where a repo keeps its database diagram, relative to its root. It is generated: never edit it by hand.
@@ -27,7 +29,7 @@ func Write(dir, out string) (bool, error) {
 	if err != nil {
 		return false, err
 	}
-	svg := []byte(erd.ReadModule(filepath.Base(abs), models).Standalone())
+	svg := []byte(buildassets.Standalone(erd.ReadModule(filepath.Base(abs), models)))
 	if old, err := os.ReadFile(out); err == nil && bytes.Equal(old, svg) {
 		return false, nil
 	}

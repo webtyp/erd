@@ -26,26 +26,31 @@ const SchemaPath = "/_schema"
 const ModuleLabel lang.Text = "Module"
 
 // nameDiagram is the widget name of the drawing: every class in the SVG is one of its parts
-// (nameDiagram.Class(partBox) = "erd__box"), coloured by css.go from the app's theme.
+// (nameDiagram.Class(PartBox) = "erd__box"), coloured by buildassets/css.go from the app's theme.
 const nameDiagram widget.Name = "erd"
 
-// The parts of the drawing. An "-error" part marks what a LevelError finding names; a
+// WidgetName and WidgetKind are the drawing's widget identity: buildassets styles it with
+// widgetstyle.For(&erd.Diagram{}).
+func (d *Diagram) WidgetName() widget.Name { return nameDiagram }
+func (d *Diagram) WidgetKind() widget.Kind { return widget.Region }
+
+// The parts of the drawing, styled by buildassets/css.go. An "-error" part marks what a LevelError finding names; a
 // warning is listed in Findings and not painted.
 const (
-	partBand        widget.Part = "band"
-	partBandTitle   widget.Part = "band-title"
-	partBox         widget.Part = "box"
-	partBoxExternal widget.Part = "box-external"
-	partBoxError    widget.Part = "box-error"
-	partHead        widget.Part = "head"
-	partName        widget.Part = "name"
-	partColumn      widget.Part = "column"
-	partColumnError widget.Part = "column-error"
-	partColumnType  widget.Part = "column-type"
-	partColumnKey   widget.Part = "column-key"
-	partEdge        widget.Part = "edge"
-	partEdgeSoft    widget.Part = "edge-soft"
-	partEdgeError   widget.Part = "edge-error"
+	PartBand        widget.Part = "band"
+	PartBandTitle   widget.Part = "band-title"
+	PartBox         widget.Part = "box"
+	PartBoxExternal widget.Part = "box-external"
+	PartBoxError    widget.Part = "box-error"
+	PartHead        widget.Part = "head"
+	PartName        widget.Part = "name"
+	PartColumn      widget.Part = "column"
+	PartColumnError widget.Part = "column-error"
+	PartColumnType  widget.Part = "column-type"
+	PartColumnKey   widget.Part = "column-key"
+	PartEdge        widget.Part = "edge"
+	PartEdgeSoft    widget.Part = "edge-soft"
+	PartEdgeError   widget.Part = "edge-error"
 )
 
 // Level says how bad a Finding is.

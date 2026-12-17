@@ -11,20 +11,17 @@ const IDPrefix = "erd-table-"
 
 const curve = 40 // horizontal pull of a foreign-key curve
 
-// SVG draws the diagram for a page that already carries the app's stylesheet (RenderCSS
+// SVG draws the diagram for a page that already carries the app's stylesheet (buildassets.RenderCSS
 // colours it): bands, foreign-key curves under the tables, then the tables. Classes and
 // geometry only; each band titled ModuleLabel + " " + its name. Same schema, same bytes.
-func (d Diagram) SVG() string { return d.svg("") }
-
-// svg writes the drawing; head goes first inside <svg> (Standalone's generated <style>).
+//
 // No background: the page or the viewer shows through.
-func (d Diagram) svg(head string) string {
+func (d Diagram) SVG() string {
 	w, h := d.bounds()
 	var b fmt.Builder
 	b.WriteString(`<svg xmlns="http://www.w3.org/2000/svg" class="`).WriteString(nameDiagram.Root().String()).WriteString(`" viewBox="0 0 `).
 		WriteString(itoa(w)).WriteString(" ").WriteString(itoa(h)).
 		WriteString(`" width="100%">`) // fills its container; the viewBox keeps the proportions
-	b.WriteString(head)
 	for bi, name := range d.bands {
 		d.drawBand(&b, bi, string(ModuleLabel)+" "+name, w)
 	}
@@ -57,10 +54,10 @@ func (d *Diagram) drawBand(b *fmt.Builder, band int, name string, width int) {
 	y := top - bandHead
 	// Edge to edge, the same inner padding (margin) on every side: tables start margin in from
 	// the left and the drawing ends margin after the widest one (bounds).
-	b.WriteString(`<rect class="`).WriteString(class(partBand)).WriteString(`" x="0" y="`).WriteString(itoa(y)).
+	b.WriteString(`<rect class="`).WriteString(class(PartBand)).WriteString(`" x="0" y="`).WriteString(itoa(y)).
 		WriteString(`" width="`).WriteString(itoa(width)).
 		WriteString(`" height="`).WriteString(itoa(bottom - y + margin)).WriteString(`" rx="6"/>`)
-	b.WriteString(`<text class="`).WriteString(class(partBandTitle)).WriteString(`" x="`).WriteString(itoa(margin)).
+	b.WriteString(`<text class="`).WriteString(class(PartBandTitle)).WriteString(`" x="`).WriteString(itoa(margin)).
 		WriteString(`" y="`).WriteString(itoa(y + 20)).WriteString(`">`).WriteString(escape(name)).WriteString("</text>")
 }
 
@@ -80,12 +77,12 @@ func (d *Diagram) drawEdge(b *fmt.Builder, e edge) {
 	case to.x+to.w > from.x:
 		x2, c2 = to.x, to.x-curve
 	}
-	cls := class(partEdge)
+	cls := class(PartEdge)
 	switch {
 	case from.columns[e.column].mark == LevelError:
-		cls += " " + class(partEdgeError)
+		cls += " " + class(PartEdgeError)
 	case e.soft:
-		cls += " " + class(partEdgeSoft)
+		cls += " " + class(PartEdgeSoft)
 	}
 	b.WriteString(`<path class="`).WriteString(cls).WriteString(`" d="M`).
 		WriteString(itoa(x1)).WriteString(" ").WriteString(itoa(y1)).
@@ -95,22 +92,22 @@ func (d *Diagram) drawEdge(b *fmt.Builder, e edge) {
 }
 
 func drawTable(b *fmt.Builder, t *table) {
-	cls := class(partBox)
+	cls := class(PartBox)
 	switch {
 	case t.mark == LevelError:
-		cls += " " + class(partBoxError)
+		cls += " " + class(PartBoxError)
 	case t.external:
-		cls += " " + class(partBoxExternal)
+		cls += " " + class(PartBoxExternal)
 	}
 	b.WriteString(`<g id="`).WriteString(IDPrefix).WriteString(escape(t.name)).WriteString(`">`)
 	b.WriteString("<title>").WriteString(escape(t.name)).WriteString("</title>")
 	box(b, cls, t.x, t.y, t.w, t.h)
-	box(b, class(partHead), t.x+1, t.y+1, t.w-2, headH-1)
-	text(b, class(partName), t.x+padX, t.y+headH-8, t.name)
+	box(b, class(PartHead), t.x+1, t.y+1, t.w-2, headH-1)
+	text(b, class(PartName), t.x+padX, t.y+headH-8, t.name)
 	for i, c := range t.columns {
-		ccls := class(partColumn)
+		ccls := class(PartColumn)
 		if c.mark == LevelError {
-			ccls += " " + class(partColumnError)
+			ccls += " " + class(PartColumnError)
 		}
 		row(b, ccls, t.x+padX, t.y+headH+i*rowH+rowH-5, c)
 	}
@@ -133,10 +130,10 @@ func text(b *fmt.Builder, cls string, x, y int, s string) {
 func row(b *fmt.Builder, cls string, x, y int, c column) {
 	b.WriteString(`<text class="`).WriteString(cls).WriteString(`" x="`).WriteString(itoa(x)).
 		WriteString(`" y="`).WriteString(itoa(y)).WriteString(`">`).WriteString(escape(c.name)).
-		WriteString(sep).WriteString(`<tspan class="`).WriteString(class(partColumnType)).WriteString(`">`).
+		WriteString(sep).WriteString(`<tspan class="`).WriteString(class(PartColumnType)).WriteString(`">`).
 		WriteString(escape(c.typ)).WriteString("</tspan>")
 	if k := rowKeys(c); k != "" {
-		b.WriteString(sep).WriteString(`<tspan class="`).WriteString(class(partColumnKey)).WriteString(`">`).
+		b.WriteString(sep).WriteString(`<tspan class="`).WriteString(class(PartColumnKey)).WriteString(`">`).
 			WriteString(k).WriteString("</tspan>")
 	}
 	b.WriteString("</text>")

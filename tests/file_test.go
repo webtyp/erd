@@ -1,5 +1,3 @@
-//go:build !wasm
-
 package tests
 
 import (
@@ -8,6 +6,7 @@ import (
 
 	"webtyp.com/css"
 	"webtyp.com/erd"
+	"webtyp.com/erd/buildassets"
 	"webtyp.com/model"
 )
 
@@ -18,11 +17,11 @@ func TestStandalone_EmbedsTheThemeNotHandWrittenCSS(t *testing.T) {
 	if strings.Contains(d.SVG(), "<style") {
 		t.Fatal("SVG() must carry no <style>: the app's stylesheet colours it")
 	}
-	file := d.Standalone()
+	file := buildassets.Standalone(d)
 	if !strings.Contains(file, "<style>") || !strings.Contains(file, css.ColorSurface.Name+":") {
-		t.Fatal("Standalone() must embed the theme's token definitions")
+		t.Fatal("buildassets.Standalone must embed the theme's token definitions")
 	}
 	if !strings.Contains(file, `id="`+erd.IDPrefix+`user"`) {
-		t.Fatal("Standalone() must draw the same tables as SVG()")
+		t.Fatal("buildassets.Standalone must draw the same tables as SVG()")
 	}
 }
