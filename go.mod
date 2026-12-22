@@ -19,7 +19,7 @@ require (
 require (
 	webtyp.com/color v0.1.19 // indirect
 	webtyp.com/country v0.0.6 // indirect
-	webtyp.com/definitioncheck v0.0.17 // indirect
+	webtyp.com/definitioncheck v0.0.19 // indirect
 	webtyp.com/escape v0.1.0 // indirect
 	webtyp.com/filetype v0.1.5 // indirect
 	webtyp.com/font v0.0.8 // indirect
