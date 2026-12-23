@@ -6,7 +6,7 @@ require (
 	webtyp.com/buildassets v0.0.1
 	webtyp.com/css v0.4.44
 	webtyp.com/ddl v0.0.69
-	webtyp.com/definitionc v0.1.62
+	webtyp.com/definitionc v0.1.63
 	webtyp.com/fmt v1.0.4
 	webtyp.com/json v0.5.40
 	webtyp.com/lang v0.1.25
@@ -19,7 +19,7 @@ require (
 require (
 	webtyp.com/color v0.1.21 // indirect
 	webtyp.com/country v0.0.6 // indirect
-	webtyp.com/definitioncheck v0.0.19 // indirect
+	webtyp.com/definitioncheck v0.0.20 // indirect
 	webtyp.com/escape v0.1.0 // indirect
 	webtyp.com/filetype v0.1.5 // indirect
 	webtyp.com/font v0.0.8 // indirect
