@@ -4,7 +4,7 @@ go 1.27.4
 
 require (
 	webtyp.com/buildassets v0.0.1
-	webtyp.com/css v0.4.51
+	webtyp.com/css v0.4.52
 	webtyp.com/ddl v0.0.69
 	webtyp.com/definitionc v0.1.65
 	webtyp.com/fmt v1.0.6
@@ -13,7 +13,7 @@ require (
 	webtyp.com/model v0.2.39
 	webtyp.com/router v0.5.31
 	webtyp.com/widget v0.6.61
-	webtyp.com/widgetstyle v0.0.13
+	webtyp.com/widgetstyle v0.0.17
 )
 
 require (
