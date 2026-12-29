@@ -6,7 +6,7 @@ require (
 	webtyp.com/buildassets v0.0.1
 	webtyp.com/css v0.4.53
 	webtyp.com/ddl v0.0.70
-	webtyp.com/definitionc v0.1.66
+	webtyp.com/definitionc v0.1.67
 	webtyp.com/fmt v1.0.6
 	webtyp.com/json v0.5.40
 	webtyp.com/lang v0.1.30
