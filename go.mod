@@ -11,14 +11,14 @@ require (
 	webtyp.com/json v0.5.40
 	webtyp.com/lang v0.1.30
 	webtyp.com/model v0.3.0
-	webtyp.com/router v0.5.32
+	webtyp.com/router v0.5.33
 	webtyp.com/widget v0.6.61
 	webtyp.com/widgetstyle v0.0.17
 )
 
 require (
 	webtyp.com/color v0.1.27 // indirect
-	webtyp.com/context v0.0.23 // indirect
+	webtyp.com/context v0.0.25 // indirect
 	webtyp.com/country v0.0.10 // indirect
 	webtyp.com/definitioncheck v0.0.22 // indirect
 	webtyp.com/escape v0.1.0 // indirect
