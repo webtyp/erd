@@ -5,7 +5,7 @@ go 1.27.4
 require (
 	webtyp.com/buildassets v0.0.1
 	webtyp.com/css v0.4.57
-	webtyp.com/ddl v0.0.70
+	webtyp.com/ddl v0.0.71
 	webtyp.com/definitionc v0.1.67
 	webtyp.com/fmt v1.0.6
 	webtyp.com/json v0.5.40
@@ -17,6 +17,7 @@ require (
 )
 
 require (
+	webtyp.com/calendar v0.1.1 // indirect
 	webtyp.com/color v0.1.29 // indirect
 	webtyp.com/context v0.0.25 // indirect
 	webtyp.com/country v0.0.11 // indirect
@@ -28,5 +29,6 @@ require (
 	webtyp.com/js v0.1.15 // indirect
 	webtyp.com/modfind v0.0.12 // indirect
 	webtyp.com/msgtype v0.1.2 // indirect
-	webtyp.com/storage v0.2.18 // indirect
+	webtyp.com/storage v0.3.1 // indirect
+	webtyp.com/time v0.7.2 // indirect
 )
